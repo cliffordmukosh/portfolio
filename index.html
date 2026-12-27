@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clifford Mukosh, Software Engineer</title>
+<meta name="description" content="Clifford Mukosh is a backend and full stack software engineer in Kenya building systems for health, public services and business.">
+<meta property="og:title" content="Clifford Mukosh, Software Engineer">
+<meta property="og:description" content="Backend and full stack engineer building systems for health, public services and business.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cliffordmukosh.github.io/portfolio/">
+<meta name="theme-color" content="#0b5d4b">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="top">
+  <header class="wrap bar">
+    <a class="brand" href="#main">Clifford Mukosh</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap hero">
+    <div class="intro">
+      <h1>I build backend systems for health, public services and business.</h1>
+      <p>I'm Clifford, a software engineer in Kenya. I work mostly in Laravel, Django and Node.js, and build the Vue, React or Angular interfaces that go with them.</p>
+      <div class="actions">
+        <a class="btn" href="Clifford_Mukosh_CV.pdf">Download CV</a>
+        <a class="btn ghost" href="mailto:cliffordmukosh@gmail.com">Email me</a>
+      </div>
+    </div>
+
+    <section class="demo" aria-labelledby="demo-title">
+      <h2 id="demo-title">Is this message a scam?</h2>
+      <p class="demo-note">Try the spam detector I trained. It runs in your browser, so nothing you type is sent anywhere.</p>
+      <label for="msg">Message</label>
+      <textarea id="msg" rows="3" maxlength="600" spellcheck="false">WINNER! You have been selected for a cash prize. Call now to claim your free reward</textarea>
+      <div class="samples">
+        <button type="button" data-text="WINNER! You have been selected for a cash prize. Call now to claim your free reward">Prize text</button>
+        <button type="button" data-text="Hi, are we still meeting at 4 today? I'll bring the documents">Normal text</button>
+      </div>
+      <div class="result" id="result" data-state="idle">
+        <div class="result-row"><strong id="verdict">Loading the model…</strong><span id="score"></span></div>
+        <div class="meter" aria-hidden="true"><i id="fill"></i></div>
+        <p id="why"></p>
+      </div>
+      <p class="sr" id="live" role="status"></p>
+      <noscript><p>The demo needs JavaScript. The rest of the page works without it.</p></noscript>
+      <p class="demo-foot">Trained on English messages from a public UK dataset, so it can miss local scams.</p>
+    </section>
+  </main>
+</div>
+
+<section id="projects" class="wrap block">
+  <h2>Projects</h2>
+
+  <article class="lead">
+    <div>
+      <h3>Emergency Ambulance Dispatch System</h3>
+      <p class="stack">Node.js, Express, React, Leaflet</p>
+      <p>A dispatch platform that connects the people involved in an emergency call. Each role sees the tools it needs, from reporting an incident to following the ambulance on its way.</p>
+      <p class="links">
+        <a href="https://github.com/Clifford537/ambulance-dispatch-system-frontend">Frontend code</a>
+        <a href="https://github.com/Clifford537/Ambulance-system-dispatch-backend">Backend code</a>
+      </p>
+    </div>
+    <dl class="roles">
+      <div><dt>Incidents</dt><dd>Reported with their location on a map</dd></div>
+      <div><dt>Tracking</dt><dd>Live ambulance positions from geolocation</dd></div>
+      <div><dt>Dashboards</dt><dd>One each for admins, dispatchers, medics and drivers</dd></div>
+      <div><dt>API</dt><dd>Secured with JWT and documented with Swagger</dd></div>
+    </dl>
+  </article>
+
+  <div class="list">
+    <article>
+      <h3>Multi-Tenant Event Management</h3>
+      <div><p>Each organisation gets its own events, users and data. Visitors register for events from a public page, and admins manage attendees.</p>
+      <p class="stack">Laravel 12, Nuxt.js, MySQL</p></div>
+      <p class="links"><a href="https://github.com/Clifford537/multi-tenant-event-manager">Backend code</a><a href="https://github.com/Clifford537/multi-tenant-event_frontend">Frontend code</a></p>
+    </article>
+    <article>
+      <h3>Belio HMIS</h3>
+      <div><p>Hospital management system covering patient records, doctor schedules, inventory, billing and reports.</p>
+      <p class="stack">Laravel, Blade, Bootstrap</p></div>
+      <p class="links"><a href="https://github.com/Clifford537/Belio_HMIS">Code</a></p>
+    </article>
+    <article>
+      <h3>Clinic Desktop App</h3>
+      <div><p>Works offline in a medical clinic, pairs with Bluetooth devices and stores records on the computer.</p>
+      <p class="stack">Electron, Python, SQLite</p></div>
+      <p class="links"><a href="https://github.com/Clifford537/medclinic_desktop_app">Code</a></p>
+    </article>
+    <article>
+      <h3>Smart Waste Management</h3>
+      <div><p>Tracks how full smart bins are and emails collectors when one needs emptying.</p>
+      <p class="stack">Django, Python, IoT</p></div>
+      <p class="links"><a href="https://github.com/Clifford537/binmanageIoT">Code</a></p>
+    </article>
+    <article>
+      <h3>Leave Management System</h3>
+      <div><p>Staff apply for leave and balances update automatically. Admins review requests and set leave types.</p>
+      <p class="stack">Angular, Express, MySQL</p></div>
+      <p class="links"><a href="https://github.com/Clifford537/leavessystem">Code</a></p>
+    </article>
+    <article>
+      <h3>Job Board</h3>
+      <div><p>Post, view and filter jobs by company or location.</p>
+      <p class="stack">React, Django REST Framework, PostgreSQL</p></div>
+      <p class="links"><a href="https://github.com/Clifford537/Job-Management-System">Code</a></p>
+    </article>
+  </div>
+</section>
+
+<section id="experience" class="tint">
+  <div class="wrap block">
+    <h2>Experience</h2>
+    <ol class="jobs">
+      <li><p class="when">2025 to present</p><div><h3>Software Developer, Leysco Ltd</h3><p>Build and maintain business applications in Laravel and Vue.js, integrate client systems, and fix production issues.</p></div></li>
+      <li><p class="when">Jan 2025 to present</p><div><h3>Backend Developer, Vortex Solutions</h3><p>Design REST APIs in Node.js and Django, model data in PostgreSQL and MySQL, and deploy with Docker and CI/CD.</p></div></li>
+      <li><p class="when">Sep 2024</p><div><h3>Backend Developer (contract), CPIMS</h3><p>Linked the Integrated Population System with the Child Protection Management Information System so both could share records.</p></div></li>
+      <li><p class="when">May to Aug 2023</p><div><h3>Full Stack Developer, Learnsoft Beliotech Solutions</h3><p>Built modules and role-based user management for a Laravel hospital system.</p></div></li>
+      <li><p class="when">Jan to May 2023</p><div><h3>Frontend Development Intern, WHTA Network</h3><p>Shipped two React projects from first commit to deployment.</p></div></li>
+    </ol>
+
+    <div class="pair">
+      <div><h2>Leadership</h2><h3>Frontend Lead</h3><p>Google Developer Student Clubs (GDSC), leadership team</p></div>
+      <div><h2>Education and certification</h2><h3>BSc Information Systems</h3><p>Maseno University, 2025</p><h3>Cybersecurity certification</h3></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="wrap block">
+  <h2>Skills</h2>
+  <dl class="skills">
+    <div><dt>Backend</dt><dd>Laravel, Django, Django REST Framework, Flask, Node.js, Express, REST APIs, Swagger</dd></div>
+    <div><dt>Frontend</dt><dd>Vue, Nuxt, React, Angular, TypeScript, Tailwind CSS, Electron</dd></div>
+    <div><dt>Data</dt><dd>PostgreSQL, MySQL, MongoDB, SQLite</dd></div>
+    <div><dt>Cloud and DevOps</dt><dd>AWS, Azure, Docker, Linux administration, CI/CD, Git</dd></div>
+    <div><dt>Payments and maps</dt><dd>M-Pesa Daraja, Stripe, PayPal, Google Maps, Leaflet</dd></div>
+    <div><dt>Machine learning</dt><dd>Python, pandas, scikit-learn, model evaluation</dd></div>
+  </dl>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Have a system to build or fix? Let's talk.</h2>
+    <a class="mail" href="mailto:cliffordmukosh@gmail.com">cliffordmukosh@gmail.com</a>
+    <p class="social">
+      <a href="https://wa.me/254111920010">WhatsApp</a>
+      <a href="https://www.linkedin.com/in/clifford-mukosh-5234a7221">LinkedIn</a>
+      <a href="https://github.com/Clifford537">GitHub</a>
+      <a href="Clifford_Mukosh_CV.pdf">CV (PDF)</a>
+    </p>
+  </div>
+</footer>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
