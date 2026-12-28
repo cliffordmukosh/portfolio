@@ -14,13 +14,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/style.css?v=2">
+<link rel="stylesheet" href="../css/style.css?v=3">
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site">
   <div class="wrap">
-    <a class="brand" href="../">Clifford Mukosh</a>
+    <a class="brand" href="../"><img src="../favicon.svg" width="42" height="42" alt=""><span>Clifford Mukosh<small>Software Engineer</small></span></a>
     <nav aria-label="Main">
       <a href="../">Home</a>
       <a href="../projects/" aria-current="page">Projects</a>
@@ -28,19 +28,20 @@
       <a href="../about/">About</a>
       <a href="../contact/">Contact</a>
     </nav>
+    <a class="btn small" href="../Clifford_Mukosh_CV.pdf?v=2">Download CV</a>
   </div>
 </header>
 <main id="main">
-<section class="wrap pagehead"><h1>Projects</h1><p>Systems I have built for health, emergency response, HR and events.</p></section>
+<section class="pagehead"><div class="wrap"><h1>Projects</h1><p>Systems I have built for health, emergency response, HR and events.</p></div></section>
 <section class="wrap features">
-<article class="feature" id="leave"><img src="../img/leave.webp" width="1400" height="621" alt="Staff dashboard showing approved and pending leave on a monthly calendar" loading="lazy"><div><h2>Leave Management System</h2><p class="stack">Angular, Express, MySQL</p><p>Staff apply for leave and see every request on a calendar, and their balances update automatically. Admins approve or reject requests and manage leave types.</p></div></article>
-<article class="feature" id="crm"><img src="../img/crm.webp" width="1400" height="621" alt="Admin dashboard with a searchable list of users" loading="lazy"><div><h2>Employee CRM</h2><p class="stack">Angular, Express</p><p>Employee records with secure sign-in. Admins search, view, edit and remove users, while staff keep their own details up to date.</p></div></article>
-<article class="feature" id="jobs"><img src="../img/jobs.webp" width="1400" height="621" alt="Form for posting a new job" loading="lazy"><div><h2>Job Board</h2><p class="stack">React, Django REST Framework, PostgreSQL</p><p>Employers post and update jobs, and visitors filter openings by company or location.</p><p class="links"><a href="https://github.com/Clifford537/Job-Management-System">View code</a></p></div></article>
+<article class="spot" id="ambulance"><div><h3>Emergency Ambulance Dispatch</h3><p>Connects everyone involved in an emergency call, from the first report to the ambulance on its way.</p><p class="stack">Node.js, Express, React, Leaflet</p><p class="links"><a href="https://github.com/Clifford537/ambulance-dispatch-system-frontend">Frontend code</a><a href="https://github.com/Clifford537/Ambulance-system-dispatch-backend">Backend code</a></p></div><ul><li><strong>Live tracking</strong>Ambulance positions on a map</li><li><strong>Incident reports</strong>Logged with their location</li><li><strong>Four dashboards</strong>Admin, dispatcher, medic and driver</li><li><strong>Secure API</strong>JWT sign-in, documented with Swagger</li></ul></article>
+<article class="feature" id="leave"><span class="frame"><img src="../img/leave.webp" width="1400" height="621" alt="Staff dashboard showing approved and pending leave on a monthly calendar" loading="lazy"></span><div><h2>Leave Management System</h2><p class="stack">Angular, Express, MySQL</p><p>Staff apply for leave and see every request on a calendar, and their balances update automatically. Admins approve or reject requests and manage leave types.</p></div></article>
+<article class="feature" id="crm"><span class="frame"><img src="../img/crm.webp" width="1400" height="621" alt="Admin dashboard with a searchable list of users" loading="lazy"></span><div><h2>Employee CRM</h2><p class="stack">Angular, Express</p><p>Employee records with secure sign-in. Admins search, view, edit and remove users, while staff keep their own details up to date.</p></div></article>
+<article class="feature" id="jobs"><span class="frame"><img src="../img/jobs.webp" width="1400" height="621" alt="Form for posting a new job" loading="lazy"></span><div><h2>Job Board</h2><p class="stack">React, Django REST Framework, PostgreSQL</p><p>Employers post and update jobs, and visitors filter openings by company or location.</p><p class="links"><a href="https://github.com/Clifford537/Job-Management-System">View code</a></p></div></article>
 </section>
 <section class="tint"><div class="wrap block">
   <h2>More projects</h2>
   <div class="list">
-<article><h3>Emergency Ambulance Dispatch</h3><div><p>Incident reporting and live ambulance tracking on a map, with separate dashboards for admins, dispatchers, medics and drivers.</p><p class="stack">Node.js, Express, React, Leaflet</p></div><p class="links"><a href="https://github.com/Clifford537/ambulance-dispatch-system-frontend">Frontend code</a><a href="https://github.com/Clifford537/Ambulance-system-dispatch-backend">Backend code</a></p></article>
 <article><h3>Multi-Tenant Event Management</h3><div><p>Each organisation's events, users and data stay separate. Visitors register from a public page.</p><p class="stack">Laravel 12, Nuxt.js, MySQL</p></div><p class="links"><a href="https://github.com/Clifford537/multi-tenant-event_frontend">Frontend code</a><a href="https://github.com/Clifford537/multi-tenant-event-manager">Backend code</a></p></article>
 <article><h3>Belio HMIS</h3><div><p>Hospital management covering patient records, doctor schedules, inventory, billing and reports.</p><p class="stack">Laravel, Blade, Bootstrap</p></div><p class="links"></p></article>
 <article><h3>Clinic Desktop App</h3><div><p>Works offline, pairs with Bluetooth devices and stores clinic records on the computer.</p><p class="stack">Electron, Python, SQLite</p></div><p class="links"><a href="https://github.com/Clifford537/medclinic_desktop_app">View code</a></p></article>
@@ -48,18 +49,16 @@
 <article><h3>SMS Spam Detector</h3><div><p>Text classifier served through an API. Catches 94% of spam at 97% precision on unseen test messages.</p><p class="stack">Python, scikit-learn, FastAPI</p></div><p class="links"></p></article>
   </div>
 </div></section>
-<section class="cta"><div class="wrap"><div><h2>Need a backend or full stack engineer?</h2><p>Tell me about the role or the system you're planning.</p></div><a class="btn light" href="../contact/">Get in touch</a></div></section>
+<section class="cta"><div class="wrap"><div><h2>Need a backend or full stack engineer?</h2><p>Tell me about the role or the system you're planning.</p></div><a class="btn" href="../contact/">Get in touch</a></div></section>
 </main>
 <footer>
-  <div class="wrap">
-    <p><strong>Clifford Mukosh</strong><br>Software engineer, Kenya</p>
-    <p class="links">
-      <a href="mailto:cliffordmukosh@gmail.com">Email</a>
-      <a href="https://www.linkedin.com/in/clifford-mukosh-5234a7221">LinkedIn</a>
-      <a href="https://github.com/Clifford537">GitHub</a>
-      <a href="../Clifford_Mukosh_CV.pdf?v=2">CV (PDF)</a>
-    </p>
+  <div class="wrap cols">
+    <div class="about"><p class="name">Clifford Mukosh</p><p>Backend and full stack software engineer in Kenya, building systems for health, public services and business.</p></div>
+    <nav aria-label="Footer"><h2>Pages</h2><a href="../">Home</a><a href="../projects/">Projects</a><a href="../experience/">Experience</a><a href="../about/">About</a><a href="../contact/">Contact</a></nav>
+    <div><h2>Contact</h2><a href="mailto:cliffordmukosh@gmail.com">cliffordmukosh@gmail.com</a><a href="tel:+254111920010">+254 111 920 010</a><a href="https://wa.me/254111920010">WhatsApp</a></div>
+    <div><h2>Profiles</h2><a href="https://www.linkedin.com/in/clifford-mukosh-5234a7221">LinkedIn</a><a href="https://github.com/Clifford537">GitHub</a><a href="../Clifford_Mukosh_CV.pdf?v=2">CV (PDF)</a></div>
   </div>
+  <div class="wrap legal"><p>© 2026 Clifford Mukosh</p><a href="#top">Back to top</a></div>
 </footer>
 </body>
 </html>
